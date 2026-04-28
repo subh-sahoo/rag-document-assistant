@@ -1,0 +1,14 @@
+# Virtual Environment
+venv/
+__pycache__/
+
+# Mac System Files
+.DS_Store
+
+# Streamlit/Python Cache
+.streamlit/
+*.pyc
+
+# Ignore private data and vector databases
+data/
+*.pdf
